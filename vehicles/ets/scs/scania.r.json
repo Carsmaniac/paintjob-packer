@@ -7,7 +7,7 @@
 	"game": "ets",
 	"author": "scs",
 	
-	"car": false,
+	"type": "truck",
 	
 	"mod": false,
 	"mod_author": "",
