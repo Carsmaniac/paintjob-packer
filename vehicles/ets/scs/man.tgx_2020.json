@@ -71,14 +71,14 @@
 			"r_fendr_top.pnt_8x4"
 		],
 		"Sideskirts": [
-			"fender_s.sideskirt",
-			"fender_s_e.sideskirt",
-			"fender_p.sideskirt",
-			"fender_p_e.sideskirt",
-			"4x2.sideskirt",
-			"4x2_e.sideskirt",
-			"4x2_p.sideskirt",
-			"4x2_p_e.sideskirt"
+			"sideskirt.fender_s",
+			"sideskirt.fender_s_e",
+			"sideskirt.fender_p",
+			"sideskirt.fender_p_e",
+			"sideskirt.4x2",
+			"sideskirt.4x2_e",
+			"sideskirt.4x2_p",
+			"sideskirt.4x2_p_e"
 		]
 	}
 }
