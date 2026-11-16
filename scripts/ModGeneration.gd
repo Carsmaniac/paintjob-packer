@@ -261,9 +261,9 @@ func copy_main_dds(game: String, vehicle_dict: Dictionary, paint_job_name: Strin
 		extract_file("%s/%s/%s.dds" % [game, vehicle_dict["file_path"], source_dds_name], "%s/%s/%s.dds"% [paint_job_name, vehicle_dict["name"], output_dds_name])
 
 
-func make_main_tobj(paint_job_name: String, vehicle_dict: Dictionary, source_dds_name: String, output_dds_name: String) -> void:
+func make_main_tobj(paint_job_name: String, vehicle_dict: Dictionary, output_dds_name: String) -> void:
 	if vehicle_dict["mod"]:
-		make_tobj("%s/%s [%s]/%s.dds"% [paint_job_name, vehicle_dict["name"], vehicle_dict["mod_author"], source_dds_name], "%s/%s [%s]/%s.tobj"% [paint_job_name, vehicle_dict["name"], vehicle_dict["mod_author"], output_dds_name])
+		make_tobj("%s/%s [%s]/%s.dds"% [paint_job_name, vehicle_dict["name"], vehicle_dict["mod_author"], output_dds_name], "%s/%s [%s]/%s.tobj"% [paint_job_name, vehicle_dict["name"], vehicle_dict["mod_author"], output_dds_name])
 	else:
 		make_tobj("%s/%s/%s.dds"% [paint_job_name, vehicle_dict["name"], output_dds_name], "%s/%s/%s.tobj"% [paint_job_name, vehicle_dict["name"], output_dds_name])
 
@@ -320,7 +320,7 @@ func make_mod(mod_dict: Dictionary, new_output_path: String) -> void:
 					make_accessory_tobj(vehicle["vehicle_dict"], paint_job["paint_job_name"])
 				make_def_sii(vehicle["vehicle_dict"], paint_job["paint_job_name"], paint_job["internal_name"], indiv["indiv_name"], indiv["cabins"], indiv["output_dds_name"])
 				copy_main_dds(mod_dict["game"], vehicle["vehicle_dict"], paint_job["paint_job_name"], indiv["source_dds_name"], indiv["output_dds_name"])
-				make_main_tobj(paint_job["paint_job_name"], vehicle["vehicle_dict"], indiv["source_dds_name"], indiv["output_dds_name"])
+				make_main_tobj(paint_job["paint_job_name"], vehicle["vehicle_dict"], indiv["output_dds_name"])
 	var popup := AcceptDialog.new()
 	popup.title = tr("EXPORT_DONET")
 	popup.theme = ResourceLoader.load("res://simple-box-theme/pjp-dark/PJPDark.tres")
